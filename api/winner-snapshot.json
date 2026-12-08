@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "generatedAt": "2026-12-07T11:15:35.548Z",
+  "generatedAt": "2026-12-08T03:25:50.099Z",
   "oddsSource": "The Odds API",
   "oddsApiDebug": {
     "leaguesQueried": 4,
     "soccerQueried": 3,
     "basketQueried": 1,
-    "creditsRemaining": 68,
+    "creditsRemaining": 24,
     "spentToday": 4,
-    "quotaNote": "credit guard: 68 left, 25d to reset — capped to 3+1",
+    "quotaNote": "credit guard: 24 left, 24d to reset — capped to 3+1",
     "keys": [
       "soccer_epl",
       "soccer_spain_la_liga",
@@ -19,340 +19,6 @@
   "tabs": {
     "yesterday": {
       "label": "אתמול",
-      "date": "2026-12-06",
-      "sports": {
-        "football": [
-          {
-            "id": "odds-24d5861f7f820bd4e070deaaa063fac9",
-            "eventId": "24d5861f7f820bd4e070deaaa063fac9",
-            "source": "The Odds API",
-            "utcDay": "2026-12-06",
-            "day": "2026-12-06",
-            "time": "22:00",
-            "sport": "כדורגל",
-            "sportId": 240,
-            "league": "לה ליגה",
-            "country": "",
-            "leaguePriority": 30,
-            "match": "Atlético Madrid - Real Betis",
-            "home": "Atlético Madrid",
-            "away": "Real Betis",
-            "pick": "Atlético Madrid",
-            "pickTeam": "Atlético Madrid",
-            "winnerPick": "Atlético Madrid",
-            "odds": 1.46,
-            "oddsRaw": 1.46,
-            "homeOdds": 1.46,
-            "drawOdds": 4.4,
-            "awayOdds": 5.8,
-            "probability": 0.684931506849315,
-            "normalizedProbability": 0.684931506849315,
-            "recommendationScore": 68,
-            "score": 68,
-            "recommended": true,
-            "outsideRange": false,
-            "status": "ממתין",
-            "matchPhase": "scheduled",
-            "bettingStatus": "available",
-            "riskLevel": "בינוני",
-            "explanation": [
-              "מקור: The Odds API — לה ליגה",
-              "Atlético Madrid הוא הפייבוריט (1.46, הסתברות 68%) — תיקו 4.40, Real Betis 5.80.",
-              "הניתוח מבוסס על יחסי שוק בלבד; פציעות ונתוני צוות אינם נכללים."
-            ],
-            "signals": [
-              "Atlético Madrid הוא הפייבוריט (1.46, הסתברות 68%) — תיקו 4.40, Real Betis 5.80."
-            ],
-            "resultKey": "240:2026-12-06:atlético madrid:real betis",
-            "verifiedAt": "2026-12-06T10:08:26.928Z",
-            "homeAsset": {
-              "name": "Atlético Madrid",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPkE8L3RleHQ+PC9zdmc+",
-              "initials": "A",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "awayAsset": {
-              "name": "Real Betis",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPlI8L3RleHQ+PC9zdmc+",
-              "initials": "R",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "leagueAsset": {
-              "name": "לה ליגה",
-              "logo": "https://imagecache.365scores.com/image/upload/f_png,w_200,h_200,c_limit/Competitions/11",
-              "initials": "ל",
-              "logoSource": "365Scores"
-            },
-            "logoVerified": true
-          },
-          {
-            "id": "odds-59e9722830fbf906910c1526eddf110c",
-            "eventId": "59e9722830fbf906910c1526eddf110c",
-            "source": "The Odds API",
-            "utcDay": "2026-12-06",
-            "day": "2026-12-06",
-            "time": "17:15",
-            "sport": "כדורגל",
-            "sportId": 240,
-            "league": "לה ליגה",
-            "country": "",
-            "leaguePriority": 30,
-            "match": "Athletic Bilbao - Real Madrid",
-            "home": "Athletic Bilbao",
-            "away": "Real Madrid",
-            "pick": "ריאל מדריד",
-            "pickTeam": "ריאל מדריד",
-            "winnerPick": "ריאל מדריד",
-            "odds": 1.5,
-            "oddsRaw": 1.5,
-            "homeOdds": 4.6,
-            "drawOdds": 4.6,
-            "awayOdds": 1.5,
-            "probability": 0.6666666666666666,
-            "normalizedProbability": 0.6666666666666666,
-            "recommendationScore": 67,
-            "score": 67,
-            "recommended": true,
-            "outsideRange": false,
-            "status": "ממתין",
-            "matchPhase": "scheduled",
-            "bettingStatus": "available",
-            "riskLevel": "בינוני",
-            "explanation": [
-              "מקור: The Odds API — לה ליגה",
-              "ריאל מדריד הוא הפייבוריט (1.50, הסתברות 67%) — Athletic Bilbao 4.60, תיקו 4.60.",
-              "הניתוח מבוסס על יחסי שוק בלבד; פציעות ונתוני צוות אינם נכללים."
-            ],
-            "signals": [
-              "ריאל מדריד הוא הפייבוריט (1.50, הסתברות 67%) — Athletic Bilbao 4.60, תיקו 4.60."
-            ],
-            "resultKey": "240:2026-12-06:athletic bilbao:real madrid",
-            "verifiedAt": "2026-12-06T10:08:26.928Z",
-            "homeAsset": {
-              "name": "Athletic Bilbao",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPkE8L3RleHQ+PC9zdmc+",
-              "initials": "A",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "awayAsset": {
-              "name": "Real Madrid",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPlI8L3RleHQ+PC9zdmc+",
-              "initials": "R",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "leagueAsset": {
-              "name": "לה ליגה",
-              "logo": "https://imagecache.365scores.com/image/upload/f_png,w_200,h_200,c_limit/Competitions/11",
-              "initials": "ל",
-              "logoSource": "365Scores"
-            },
-            "logoVerified": true
-          },
-          {
-            "id": "odds-cd4d6b19f7f06ffc538fbbb6984fb4c4",
-            "eventId": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-            "source": "The Odds API",
-            "utcDay": "2026-12-06",
-            "day": "2026-12-06",
-            "time": "16:30",
-            "sport": "כדורגל",
-            "sportId": 240,
-            "league": "בונדסליגה",
-            "country": "",
-            "leaguePriority": 30,
-            "match": "FC Schalke 04 - Borussia Dortmund",
-            "home": "FC Schalke 04",
-            "away": "Borussia Dortmund",
-            "pick": "בוורוסיה דורטמונד",
-            "pickTeam": "בוורוסיה דורטמונד",
-            "winnerPick": "בוורוסיה דורטמונד",
-            "odds": 1.69,
-            "oddsRaw": 1.69,
-            "homeOdds": 5.12,
-            "drawOdds": 4.37,
-            "awayOdds": 1.69,
-            "probability": 0.591715976331361,
-            "normalizedProbability": 0.591715976331361,
-            "recommendationScore": 59,
-            "score": 59,
-            "recommended": true,
-            "outsideRange": false,
-            "status": "ממתין",
-            "matchPhase": "scheduled",
-            "bettingStatus": "available",
-            "riskLevel": "בינוני",
-            "explanation": [
-              "מקור: The Odds API — בונדסליגה",
-              "בוורוסיה דורטמונד הוא הפייבוריט (1.69, הסתברות 59%) — FC Schalke 04 5.12, תיקו 4.37.",
-              "הניתוח מבוסס על יחסי שוק בלבד; פציעות ונתוני צוות אינם נכללים."
-            ],
-            "signals": [
-              "בוורוסיה דורטמונד הוא הפייבוריט (1.69, הסתברות 59%) — FC Schalke 04 5.12, תיקו 4.37."
-            ],
-            "resultKey": "240:2026-12-06:schalke 04:borussia dortmund",
-            "verifiedAt": "2026-12-06T10:08:26.925Z",
-            "homeAsset": {
-              "name": "FC Schalke 04",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPkY8L3RleHQ+PC9zdmc+",
-              "initials": "F",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "awayAsset": {
-              "name": "Borussia Dortmund",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPkI8L3RleHQ+PC9zdmc+",
-              "initials": "B",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "leagueAsset": {
-              "name": "בונדסליגה",
-              "logo": "https://imagecache.365scores.com/image/upload/f_png,w_200,h_200,c_limit/Competitions/25",
-              "initials": "ב",
-              "logoSource": "365Scores"
-            },
-            "logoVerified": true
-          },
-          {
-            "id": "odds-e6ead961d2200d2a81bb31c2e3e4b09b",
-            "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
-            "source": "The Odds API",
-            "utcDay": "2026-12-06",
-            "day": "2026-12-06",
-            "time": "16:00",
-            "sport": "כדורגל",
-            "sportId": 240,
-            "league": "פרמייר ליג",
-            "country": "",
-            "leaguePriority": 30,
-            "match": "Newcastle United - Sunderland",
-            "home": "Newcastle United",
-            "away": "Sunderland",
-            "pick": "ניוקאסל",
-            "pickTeam": "ניוקאסל",
-            "winnerPick": "ניוקאסל",
-            "odds": 1.79,
-            "oddsRaw": 1.79,
-            "homeOdds": 1.79,
-            "drawOdds": 3.66,
-            "awayOdds": 5,
-            "probability": 0.5586592178770949,
-            "normalizedProbability": 0.5586592178770949,
-            "recommendationScore": 56,
-            "score": 56,
-            "recommended": true,
-            "outsideRange": false,
-            "status": "ממתין",
-            "matchPhase": "scheduled",
-            "bettingStatus": "available",
-            "riskLevel": "בינוני",
-            "explanation": [
-              "מקור: The Odds API — פרמייר ליג",
-              "ניוקאסל הוא הפייבוריט (1.79, הסתברות 56%) — תיקו 3.66, Sunderland 5.00.",
-              "הניתוח מבוסס על יחסי שוק בלבד; פציעות ונתוני צוות אינם נכללים."
-            ],
-            "signals": [
-              "ניוקאסל הוא הפייבוריט (1.79, הסתברות 56%) — תיקו 3.66, Sunderland 5.00."
-            ],
-            "resultKey": "240:2026-12-06:newcastle united:sunderland",
-            "verifiedAt": "2026-12-06T10:08:26.927Z",
-            "homeAsset": {
-              "name": "Newcastle United",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPk48L3RleHQ+PC9zdmc+",
-              "initials": "N",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "awayAsset": {
-              "name": "Sunderland",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPlM8L3RleHQ+PC9zdmc+",
-              "initials": "S",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "leagueAsset": {
-              "name": "פרמייר ליג",
-              "logo": "https://imagecache.365scores.com/image/upload/f_png,w_200,h_200,c_limit/Competitions/5640",
-              "initials": "פ",
-              "logoSource": "365Scores"
-            },
-            "logoVerified": true
-          },
-          {
-            "id": "odds-a1b1684ab8d51cc6692d6337106459ce",
-            "eventId": "a1b1684ab8d51cc6692d6337106459ce",
-            "source": "The Odds API",
-            "utcDay": "2026-12-06",
-            "day": "2026-12-06",
-            "time": "18:30",
-            "sport": "כדורגל",
-            "sportId": 240,
-            "league": "בונדסליגה",
-            "country": "",
-            "leaguePriority": 30,
-            "match": "Elversberg - VfB Stuttgart",
-            "home": "Elversberg",
-            "away": "VfB Stuttgart",
-            "pick": "שטוטגרט",
-            "pickTeam": "שטוטגרט",
-            "winnerPick": "שטוטגרט",
-            "odds": 1.98,
-            "oddsRaw": 1.98,
-            "homeOdds": 3.52,
-            "drawOdds": 4.41,
-            "awayOdds": 1.98,
-            "probability": 0.5050505050505051,
-            "normalizedProbability": 0.5050505050505051,
-            "recommendationScore": 51,
-            "score": 51,
-            "recommended": true,
-            "outsideRange": false,
-            "status": "ממתין",
-            "matchPhase": "scheduled",
-            "bettingStatus": "available",
-            "riskLevel": "בינוני",
-            "explanation": [
-              "מקור: The Odds API — בונדסליגה",
-              "שטוטגרט הוא הפייבוריט (1.98, הסתברות 51%) — Elversberg 3.52, תיקו 4.41.",
-              "הניתוח מבוסס על יחסי שוק בלבד; פציעות ונתוני צוות אינם נכללים."
-            ],
-            "signals": [
-              "שטוטגרט הוא הפייבוריט (1.98, הסתברות 51%) — Elversberg 3.52, תיקו 4.41."
-            ],
-            "resultKey": "240:2026-12-06:elversberg:vfb stuttgart",
-            "verifiedAt": "2026-12-06T10:08:26.926Z",
-            "homeAsset": {
-              "name": "Elversberg",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPkU8L3RleHQ+PC9zdmc+",
-              "initials": "E",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "awayAsset": {
-              "name": "VfB Stuttgart",
-              "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NCA1MCI+PHJlY3Qgd2lkdGg9IjQ0IiBoZWlnaHQ9IjUwIiByeD0iMTAiIGZpbGw9IiMxMDE2MWIiLz48cGF0aCBkPSJNMjIgMyBMMzkgMTEgTDM5IDI4IFEzOSA0MSAyMiA0NyBRNSA0MSA1IDI4IEw1IDExIFoiIGZpbGw9IiMxODIwMjciLz48cGF0aCBkPSJNMjIgOCBMMzUgMTQgTDM1IDI4IFEzNSAzOCAyMiA0MyBROSAzOCA5IDI4IEw5IDE0IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzlhYTZhZiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1kYXNoYXJyYXk9IjQgMyIvPjx0ZXh0IHg9IjIyIiB5PSIzMiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZpbGw9IiNlOGVlZjIiPlY8L3RleHQ+PC9zdmc+",
-              "initials": "V",
-              "logoSource": "generated team badge",
-              "logoTier": 1
-            },
-            "leagueAsset": {
-              "name": "בונדסליגה",
-              "logo": "https://imagecache.365scores.com/image/upload/f_png,w_200,h_200,c_limit/Competitions/25",
-              "initials": "ב",
-              "logoSource": "365Scores"
-            },
-            "logoVerified": true
-          }
-        ],
-        "basketball": []
-      }
-    },
-    "today": {
-      "label": "היום",
       "date": "2026-12-07",
       "sports": {
         "football": [
@@ -404,12 +70,65 @@
         "basketball": []
       }
     },
-    "tomorrow": {
-      "label": "מחר",
+    "today": {
+      "label": "היום",
       "date": "2026-12-08",
       "sports": {
         "football": [],
         "basketball": []
+      }
+    },
+    "tomorrow": {
+      "label": "מחר",
+      "date": "2026-12-09",
+      "sports": {
+        "football": [],
+        "basketball": [
+          {
+            "id": "odds-994841302ef041e3412378ba0361a5dc",
+            "eventId": "994841302ef041e3412378ba0361a5dc",
+            "source": "The Odds API",
+            "utcDay": "2026-12-09",
+            "day": "2026-12-09",
+            "time": "10:30",
+            "sport": "כדורסל",
+            "sportId": 227,
+            "league": "NBL (אוסטרליה)",
+            "country": "",
+            "leaguePriority": 70,
+            "match": "Cairns Taipans - Adelaide 36ers",
+            "home": "Cairns Taipans",
+            "away": "Adelaide 36ers",
+            "pick": "Adelaide 36ers",
+            "pickTeam": "Adelaide 36ers",
+            "winnerPick": "Adelaide 36ers",
+            "odds": 1.68,
+            "oddsRaw": 1.68,
+            "homeOdds": 2.08,
+            "drawOdds": null,
+            "awayOdds": 1.68,
+            "probability": 0.5952380952380952,
+            "normalizedProbability": 0.5952380952380952,
+            "recommendationScore": 60,
+            "score": 60,
+            "recommended": true,
+            "outsideRange": false,
+            "status": "ממתין",
+            "matchPhase": "scheduled",
+            "bettingStatus": "available",
+            "riskLevel": "בינוני",
+            "explanation": [
+              "מקור: The Odds API — NBL (אוסטרליה)",
+              "Adelaide 36ers הוא הפייבוריט (1.68, הסתברות 60%) — Cairns Taipans 2.08.",
+              "הניתוח מבוסס על יחסי שוק בלבד; פציעות ונתוני צוות אינם נכללים."
+            ],
+            "signals": [
+              "Adelaide 36ers הוא הפייבוריט (1.68, הסתברות 60%) — Cairns Taipans 2.08."
+            ],
+            "resultKey": "227:2026-12-09:cairns taipans:adelaide 36ers",
+            "verifiedAt": "2026-12-08T03:25:50.098Z"
+          }
+        ]
       }
     }
   },
